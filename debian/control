@@ -3,6 +3,7 @@ Maintainer: Richard Kettlewell <rjk@greenend.org.uk>
 Priority: optional
 Standards-Version: 3.0.1.0
 Vcs-Git: http://www.greenend.org.uk/rjk/git/gaise
+Rules-Requires-Root: no
 
 Package: gaise
 Architecture: any

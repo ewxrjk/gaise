@@ -32,7 +32,7 @@ build:
 cleanpkg-gaise:
 	rm -rf debian/gaise
 
-pkg-gaise:
+pkg-gaise: build
 	rm -rf debian/gaise
 	mkdir -p debian/gaise
 	mkdir -p debian/gaise/DEBIAN
@@ -57,9 +57,9 @@ pkg-gaise:
 		find -name DEBIAN -prune -o -type f -print \
 			| sed 's/^\.\///' \
 			| xargs md5sum > DEBIAN/md5sums
-	chown -R root:root debian/gaise
+	#chown -R root:root debian/gaise
 	chmod -R g-ws debian/gaise
-	dpkg --build debian/gaise ..
+	dpkg-deb --build --root-owner-group debian/gaise ..
 
 
 binary: binary-arch binary-indep
