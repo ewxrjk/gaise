@@ -1,3 +1,9 @@
+gaise (0.4+deb13u0) stable; urgency=medium
+
+  * Rebuild for trixie
+
+ -- Richard Kettlewell <rjk@terraraq.uk>  Sun, 07 Sep 2025 13:24:37 +0100
+
 gaise (0.4) unstable; urgency=medium
 
   * PIC, modernize approach to hardening.
